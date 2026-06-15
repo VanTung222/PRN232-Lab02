@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5881C0D-5C9B-4030-9B2D-52D10246D600}|ProductManagementRazorPages\\ProductManagementRazorPages.csproj|d:\\specialization8\\prn232\\lab\\lab02\\productmanagementrazorpages\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D5881C0D-5C9B-4030-9B2D-52D10246D600}|ProductManagementRazorPages\\ProductManagementRazorPages.csproj|solutionrelative:productmanagementrazorpages\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5881C0D-5C9B-4030-9B2D-52D10246D600}|ProductManagementRazorPages\\ProductManagementRazorPages.csproj|d:\\specialization8\\prn232\\lab\\lab02\\productmanagementrazorpages\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5881C0D-5C9B-4030-9B2D-52D10246D600}|ProductManagementRazorPages\\ProductManagementRazorPages.csproj|solutionrelative:productmanagementrazorpages\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D3F1D1E-E8DC-4D04-ABE1-B0548027E78E}|Services\\Services.csproj|d:\\specialization8\\prn232\\lab\\lab02\\services\\cosmeticinformationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D3F1D1E-E8DC-4D04-ABE1-B0548027E78E}|Services\\Services.csproj|solutionrelative:services\\cosmeticinformationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EAC417-C91E-4C06-84BC-73F0D5F83399}|Repositories\\Repositories.csproj|d:\\specialization8\\prn232\\lab\\lab02\\repositories\\cosmeticinformationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EAC417-C91E-4C06-84BC-73F0D5F83399}|Repositories\\Repositories.csproj|solutionrelative:repositories\\cosmeticinformationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5881C0D-5C9B-4030-9B2D-52D10246D600}|ProductManagementRazorPages\\ProductManagementRazorPages.csproj|d:\\specialization8\\prn232\\lab\\lab02\\productmanagementrazorpages\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5881C0D-5C9B-4030-9B2D-52D10246D600}|ProductManagementRazorPages\\ProductManagementRazorPages.csproj|solutionrelative:productmanagementrazorpages\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5881C0D-5C9B-4030-9B2D-52D10246D600}|ProductManagementRazorPages\\ProductManagementRazorPages.csproj|d:\\specialization8\\prn232\\lab\\lab02\\productmanagementrazorpages\\controllers\\cosmeticinformationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5881C0D-5C9B-4030-9B2D-52D10246D600}|ProductManagementRazorPages\\ProductManagementRazorPages.csproj|solutionrelative:productmanagementrazorpages\\controllers\\cosmeticinformationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A913FD5-0419-452E-9EEA-70705F3551FD}|DataAccessObjects\\DataAccessObjects.csproj|d:\\specialization8\\prn232\\lab\\lab02\\dataaccessobjects\\systemaccountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A913FD5-0419-452E-9EEA-70705F3551FD}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\systemaccountdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A913FD5-0419-452E-9EEA-70705F3551FD}|DataAccessObjects\\DataAccessObjects.csproj|d:\\specialization8\\prn232\\lab\\lab02\\dataaccessobjects\\cosmeticsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A913FD5-0419-452E-9EEA-70705F3551FD}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\cosmeticsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A913FD5-0419-452E-9EEA-70705F3551FD}|DataAccessObjects\\DataAccessObjects.csproj|d:\\specialization8\\prn232\\lab\\lab02\\dataaccessobjects\\cosmeticinformationdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A913FD5-0419-452E-9EEA-70705F3551FD}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\cosmeticinformationdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAC396C8-B0C4-4AD5-9532-B2B288190E26}|BusinessObjects\\BusinessObjects.csproj|d:\\specialization8\\prn232\\lab\\lab02\\businessobjects\\cosmeticinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAC396C8-B0C4-4AD5-9532-B2B288190E26}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\cosmeticinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAC396C8-B0C4-4AD5-9532-B2B288190E26}|BusinessObjects\\BusinessObjects.csproj|d:\\specialization8\\prn232\\lab\\lab02\\businessobjects\\systemaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAC396C8-B0C4-4AD5-9532-B2B288190E26}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\systemaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAC396C8-B0C4-4AD5-9532-B2B288190E26}|BusinessObjects\\BusinessObjects.csproj|d:\\specialization8\\prn232\\lab\\lab02\\businessobjects\\cosmeticcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAC396C8-B0C4-4AD5-9532-B2B288190E26}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\cosmeticcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountDTO.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\ProductManagementRazorPages\\AccountDTO.cs",
+              "RelativeDocumentMoniker": "ProductManagementRazorPages\\AccountDTO.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\ProductManagementRazorPages\\AccountDTO.cs",
+              "RelativeToolTip": "ProductManagementRazorPages\\AccountDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:56:43.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CosmeticInformationRepository.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\Repositories\\CosmeticInformationRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CosmeticInformationRepository.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\Repositories\\CosmeticInformationRepository.cs",
+              "RelativeToolTip": "Repositories\\CosmeticInformationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:45:38.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CosmeticInformationsController.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\ProductManagementRazorPages\\Controllers\\CosmeticInformationsController.cs",
+              "RelativeDocumentMoniker": "ProductManagementRazorPages\\Controllers\\CosmeticInformationsController.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\ProductManagementRazorPages\\Controllers\\CosmeticInformationsController.cs",
+              "RelativeToolTip": "ProductManagementRazorPages\\Controllers\\CosmeticInformationsController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:45:26.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\ProductManagementRazorPages\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductManagementRazorPages\\appsettings.json",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\ProductManagementRazorPages\\appsettings.json",
+              "RelativeToolTip": "ProductManagementRazorPages\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-15T03:33:05.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CosmeticInformationService.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\Services\\CosmeticInformationService.cs",
+              "RelativeDocumentMoniker": "Services\\CosmeticInformationService.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\Services\\CosmeticInformationService.cs",
+              "RelativeToolTip": "Services\\CosmeticInformationService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:45:42.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SystemAccountDAO.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\DataAccessObjects\\SystemAccountDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\SystemAccountDAO.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\DataAccessObjects\\SystemAccountDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\SystemAccountDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:45:22.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CosmeticInformationDAO.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\DataAccessObjects\\CosmeticInformationDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\CosmeticInformationDAO.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\DataAccessObjects\\CosmeticInformationDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\CosmeticInformationDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:45:21.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\ProductManagementRazorPages\\Program.cs",
+              "RelativeDocumentMoniker": "ProductManagementRazorPages\\Program.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\ProductManagementRazorPages\\Program.cs",
+              "RelativeToolTip": "ProductManagementRazorPages\\Program.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:25:24.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CosmeticInformation.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\BusinessObjects\\CosmeticInformation.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\CosmeticInformation.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\BusinessObjects\\CosmeticInformation.cs",
+              "RelativeToolTip": "BusinessObjects\\CosmeticInformation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:45:16.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SystemAccount.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\BusinessObjects\\SystemAccount.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\SystemAccount.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\BusinessObjects\\SystemAccount.cs",
+              "RelativeToolTip": "BusinessObjects\\SystemAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:45:15.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CosmeticsDbContext.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\DataAccessObjects\\CosmeticsDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\CosmeticsDbContext.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\DataAccessObjects\\CosmeticsDbContext.cs",
+              "RelativeToolTip": "DataAccessObjects\\CosmeticsDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:32:35.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CosmeticCategory.cs",
+              "DocumentMoniker": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\BusinessObjects\\CosmeticCategory.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\CosmeticCategory.cs",
+              "ToolTip": "D:\\Specialization8\\PRN232\\Lab\\Lab02\\BusinessObjects\\CosmeticCategory.cs",
+              "RelativeToolTip": "BusinessObjects\\CosmeticCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T03:45:14.607Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 64,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\bin\Debug\net8.0\Repositories.deps.json
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\bin\Debug\net8.0\Repositories.dll
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\bin\Debug\net8.0\Repositories.pdb
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\bin\Debug\net8.0\DataAccessObjects.dll
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\Repositories.dll
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\Repositories.pdb
+D:\Specialization8\PRN232\Lab\Lab02\Repositories\obj\Debug\net8.0\ref\Repositories.dll
